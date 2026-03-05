@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 6 - Holy Grail Layout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Number Sorting Tool</h1>
+    </header>
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">About Me</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Number Statistics Calculator</h2>
+    
+        <input type="text" id="numberInput" placeholder="Example: 5,2,9,1">
+        <button id="calculateBtn">Calculate</button>
+    
+        <div id="result"></div>
+    </main>
+
+    <<aside class="ad">
+
+        <a href="https://www.amazon.com/dp/B09V3HN1KC" target="_blank">
+            <img src="https://m.media-amazon.com/images/I/61LtuGzXeaL._AC_SL1500_.jpg"
+                 alt="Wireless Mouse">
+        </a>
+    
+        <a href="https://www.amazon.com/dp/B08N5WRWNW" target="_blank">
+            <img src="https://m.media-amazon.com/images/I/71an9eiBxpL._AC_SL1500_.jpg"
+                 alt="Bluetooth Headphones">
+        </a>
+    
+    </aside>
+
+    <footer>
+        <h3>Addendum</h3>
+        <p>
+            I built a Number Statistics Calculator using JavaScript that calculates
+            sum, average, minimum, and maximum from user input. I used arrays and a loop
+            to process the numbers and handled string-to-number conversion issues.
+        </p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+<footer>
+    <p> 
+        <span id="lastModified"></span>
+    </p>
+</footer>
+<script type="text/javascript">
+     var x = document.lastModified;
+     document.getElementById('lastModified').textContent = x;
+</script>
+</body>
+</html>
